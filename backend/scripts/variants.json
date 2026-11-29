@@ -1,0 +1,5 @@
+[
+  { "value": "rule_based", "weight": 34 },
+  { "value": "predictive_ai", "weight": 33 },
+  { "value": "multi_agent", "weight": 33 }
+]
